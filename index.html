@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compra Certa — Case de UX/UI | Yara Fabricia</title>
+<meta name="description" content="Estudo de caso conceitual de UX/UI: Compra Certa, uma lista de mercado compartilhada pelo casal que mostra o que o outro já comprou e quanto falta do orçamento do mês. Por Yara Fabricia.">
+<meta property="og:title" content="Compra Certa — Case de UX/UI">
+<meta property="og:description" content="Uma lista de mercado do casal, com preço em cada item e o total comparado ao orçamento enquanto vocês compram.">
+<meta property="og:image" content="img/final-lista.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-row">
+    <a href="https://portfolioyarauxuidesign.vercel.app">&larr; Portfólio</a>
+    <span class="nav-brand">Compra Certa</span>
+    <div class="nav-links">
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#solucao">Solução</a>
+      <a href="#telas">Telas</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Estudo de caso · UX/UI Design</div>
+    <div class="hero-title">
+      <img src="img/logo-simbolo.svg" alt="" width="84" height="84">
+      <h1>Compra <span>Certa</span></h1>
+    </div>
+    <p class="hero-lede">Uma lista de mercado compartilhada pelo casal: mostra o que o outro já comprou e quanto ainda falta do orçamento do mês, enquanto vocês estão no corredor, e não só no caixa.</p>
+    <dl class="meta">
+      <div><dt>Papel</dt><dd>Pesquisa, UX e UI (projeto individual)</dd></div>
+      <div><dt>Período</dt><dd>Dez 2026</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma, FigJam</dd></div>
+      <div><dt>Plataforma</dt><dd>App mobile (390 × 844)</dd></div>
+    </dl>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://www.figma.com/proto/nS1l9JQclnk2PEqGbiZoUL/Compra-Certa?node-id=12-927&amp;page-id=12%3A926&amp;starting-point-node-id=12%3A927&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir o protótipo</a>
+      <a class="btn btn-ghost" href="#telas">Ver as telas</a>
+    </div>
+    <div class="note" role="note">
+      <span aria-hidden="true">⚠️</span>
+      <div><strong>Projeto conceitual.</strong> Não fiz entrevistas nem testes com pessoas reais. A pesquisa usa dados públicos, 35 avaliações de apps de lista de compras, análise de concorrentes, uma proto-persona e avaliação heurística. Os nomes, preços e mercados das telas são fictícios, e as decisões são hipóteses a validar.</div>
+    </div>
+    <nav class="toc" aria-label="Seções do case">
+      <a href="#contexto">Contexto</a>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#persona">Persona</a>
+      <a href="#problema">Problema</a>
+      <a href="#solucao">Solução</a>
+      <a href="#fluxo">Fluxo e escopo</a>
+      <a href="#evolucao">Wireframe à interface final</a>
+      <a href="#identidade">Identidade visual</a>
+      <a href="#avaliacao">Avaliação</a>
+      <a href="#telas">Telas finais</a>
+      <a href="#aprendizados">Aprendizados</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="contexto">
+    <div class="section-label">01 · Contexto</div>
+    <h2>A lista existe. O total só aparece no caixa.</h2>
+    <div class="stats">
+      <div class="stat"><b>53%</b><span>dos brasileiros definem antes os itens da compra de abastecimento (média global: 46%)</span></div>
+      <div class="stat"><b>7,60%</b><span>foi a alta dos alimentos em 2024 para as famílias de menor renda (INPC)</span></div>
+      <div class="stat"><b>2,63%</b><span>foi a alta em 2025: o preço muda, e o orçamento do mês sente</span></div>
+    </div>
+    <p class="sources">Fontes: NielsenIQ, apresentado na convenção da ABAD, via Correio Braziliense (18/06/2024, amostra não informada); IBGE, via Brasil de Fato (09/01/2026).</p>
+    <p>Fazer lista já é hábito. O problema começa no mercado: a lista não tem preço, ninguém sabe quanto já foi gasto, e quem divide a casa não sabe o que o outro já comprou. O total só aparece no caixa.</p>
+    <p>Escolhi como público principal os <strong>casais que dividem as compras</strong>. Quem mora sozinho, famílias e quem precisa economizar ficaram como públicos secundários.</p>
+    <p><strong>Pergunta do projeto:</strong> como ajudar o casal a planejar e acompanhar o gasto <em>durante</em> a compra, sem comprar duas vezes o mesmo item?</p>
+  </section>
+
+  <section id="pesquisa">
+    <div class="section-label">02 · Pesquisa</div>
+    <h2>35 avaliações e 5 hipóteses</h2>
+    <p>Comecei com 5 hipóteses e fui atrás do que as pessoas já dizem sobre apps de lista de compras na App Store: Bring!, Listonic, IntelliList, Menor Preço e outros. Juntei 35 avaliações numa planilha, separei o que era citação literal do que era resumo, e classifiquei cada uma por hipótese.</p>
+
+    <div class="stats">
+      <div class="stat"><b>35</b><span>avaliações de 13 apps analisadas</span></div>
+      <div class="stat"><b>7 e 7</b><span>avaliações pedem preço e total (H2) e lista compartilhada (H5)</span></div>
+      <div class="stat"><b>4</b><span>padrões novos: uso dentro do mercado, confiança nos dados, simplicidade e tamanho da letra</span></div>
+    </div>
+
+    <h3>O que as avaliações disseram sobre cada hipótese</h3>
+    <ul class="hyp">
+      <li><span><strong>H2</strong> · As pessoas estouram o orçamento porque não veem o total enquanto compram</span><span class="verdict v-ok">Confirmada, a mais forte</span></li>
+      <li><span><strong>H5</strong> · Casais e famílias não têm uma lista compartilhada de verdade</span><span class="verdict v-ok">Confirmada</span></li>
+      <li><span><strong>H3</strong> · Os preços variam e anotar dá trabalho</span><span class="verdict v-part">Parcial</span></li>
+      <li><span><strong>H1</strong> · As pessoas esquecem itens porque a lista não acompanha o que acabou</span><span class="verdict v-part">Fraca</span></li>
+      <li><span><strong>H4</strong> · A compra por impulso pesa mais que o esquecimento</span><span class="verdict v-no">Sem evidência, fora da v1</span></li>
+    </ul>
+
+    <figure class="board">
+      <a href="img/evidencias.png" target="_blank" rel="noopener"><img src="img/evidencias.png" alt="Post-its de evidências agrupados por hipótese no FigJam" loading="lazy" width="2000" height="1152"></a>
+      <figcaption>Evidências por hipótese no FigJam.</figcaption>
+    </figure>
+
+    <blockquote>
+      "Desisti e deletei porque o aplicativo não deixa ver o quanto eu gastaria."
+      <cite>Avaliação do app Daki, App Store Brasil (2021)</cite>
+    </blockquote>
+    <blockquote>
+      "Uma função que não tem é poder compartilhar as listas com meu esposo."
+      <cite>Avaliação de app de lista de compras, App Store Brasil (2024)</cite>
+    </blockquote>
+    <blockquote>
+      "Só precisa aumentar o tamanho das fontes dos itens adicionados. As letras são muito pequenas e os usuários com problemas de visão agradecem."
+      <cite>Avaliação do Bring!, App Store Brasil (2025)</cite>
+    </blockquote>
+
+    <p><strong>O que mudou a direção:</strong> o Bring!, o app mais citado, tem lista compartilhada, mas não tem campo de preço. E o Listonic já oferece controle de orçamento. Então o diferencial não podia ser "ter orçamento": virou <strong>deixar claro, durante a compra, o total do casal comparado ao orçamento do mês</strong>.</p>
+    <p><strong>Priorização:</strong> 1º lista compartilhada do casal com preço e total (H2 + H5); 2º confiança e uso no mercado (sincronização visível, funciona sem conta); 3º guardar o último preço pago (H3); 4º acessibilidade desde o início (letra grande, contraste, área de toque).</p>
+  </section>
+
+  <section id="persona">
+    <div class="section-label">03 · Proto-persona</div>
+    <h2>Verônica, 35, e Marcos, 38</h2>
+    <p>Verônica é atendente de farmácia e Marcos é vendedor. Moram em São Paulo/SP. Ela passa no mercado cerca de 4 vezes por semana, em compras rápidas, e a lista do casal fica no WhatsApp, sem preço, sem total e sem marcar o que já foi comprado. A meta do casal é gastar até R$ 1.000 por mês no mercado.</p>
+    <p>É uma proto-persona: uma hipótese montada a partir das avaliações, não validada com usuários. As falas são ilustrativas.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Frustração da Verônica · H5</span><p>"Acontece muito de eu ir ao supermercado e comprar algo e o Marcos já comprou, porém esquece de me avisar."</p></div>
+      <div class="card"><span class="tag">Frustração do Marcos · H2</span><p>"Gostaria que houvesse um jeito de controlar o orçamento com supermercado, já que as coisas estão tão caras."</p></div>
+    </div>
+    <figure class="board">
+      <a href="img/persona.png" target="_blank" rel="noopener"><img src="img/persona.png" alt="Proto-persona Verônica e Marcos no FigJam" loading="lazy" width="1880" height="836"></a>
+      <figcaption>Proto-persona no FigJam.</figcaption>
+    </figure>
+    <h3>Jornada atual</h3>
+    <p>Mapeei a jornada de hoje, com a lista no WhatsApp, em 6 fases: lembrar, combinar, ir ao mercado, corredor, caixa e em casa. O ponto mais baixo é o caixa: é ali que o casal descobre quanto gastou.</p>
+    <figure class="board">
+      <a href="img/jornada.png" target="_blank" rel="noopener"><img src="img/jornada.png" alt="Jornada atual da Verônica em 6 fases, com ações, pensamentos, emoções, dores e oportunidades" loading="lazy" width="1880" height="880"></a>
+      <figcaption>Jornada atual no FigJam.</figcaption>
+    </figure>
+  </section>
+
+  <section id="problema">
+    <div class="section-label">04 · Definição</div>
+    <h2>O problema</h2>
+    <div class="problem">
+      <p>"Verônica e Marcos dividem as compras do mercado, mas a lista no WhatsApp não mostra o que o outro já comprou nem quanto já foi gasto. Por isso, compram itens repetidos e só descobrem se passaram do orçamento do mês quando chegam ao caixa."</p>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="tag">Como poderíamos 1</span><h4>O que o outro já comprou</h4><p>...ajudar o casal a saber o que o outro já comprou?</p></div>
+      <div class="card"><span class="tag">Como poderíamos 2</span><h4>Quanto ainda dá para gastar</h4><p>...ajudar o casal a saber, durante a compra, quanto ainda pode gastar do orçamento do mês?</p></div>
+      <div class="card"><span class="tag">Como poderíamos 3</span><h4>Com pressa no corredor</h4><p>...ajudar o casal a montar e conferir a lista rapidamente, com pressa no corredor?</p></div>
+      <div class="card"><span class="tag">Proposta de valor</span><p>Para casais que dividem as compras do mercado, o Compra Certa é uma lista compartilhada que mostra em tempo real o que o outro já comprou e quanto falta do orçamento do mês. Diferente de apps como o Bring!, cada item tem preço, e o total aparece enquanto vocês compram.</p></div>
+    </div>
+  </section>
+
+  <section id="solucao">
+    <div class="section-label">05 · Solução</div>
+    <h2>O total do casal, do corredor ao caixa</h2>
+    <p>As 3 perguntas viraram uma só tela, a lista de compras, que leva até o fechamento da compra:</p>
+    <div class="screens">
+      <figure class="screen"><img src="img/final-lista.png" alt="Lista de compras com preço por item, item marcado como comprado por Marcos e total fixo no rodapé" loading="lazy" width="390" height="844"><figcaption><strong>Lista do casal (CP1 e CP3)</strong><br>Cada item mostra quem adicionou. O que o Marcos já comprou aparece riscado, com "Comprado por Marcos".</figcaption></figure>
+      <figure class="screen"><img src="img/final-orcamento.png" alt="Orçamento do mês com R$ 640 de R$ 1.000 e a lista das compras do mês" loading="lazy" width="390" height="844"><figcaption><strong>Orçamento do mês (CP2)</strong><br>O rodapé da lista mostra o total e quanto falta para R$ 1.000. Aqui o casal vê de onde veio cada gasto.</figcaption></figure>
+      <figure class="screen"><img src="img/final-fechar.png" alt="Fechar compra com planejado, pago no caixa e quanto foi pago a mais" loading="lazy" width="390" height="844"><figcaption><strong>Fechar compra</strong><br>Compara o planejado com o valor do caixa, leva o que faltou para a próxima lista e avisa o Marcos.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="fluxo">
+    <div class="section-label">06 · Fluxo, arquitetura e escopo</div>
+    <h2>Da lista ao caixa, sem surpresa</h2>
+    <p><strong>Fluxo principal:</strong> a Verônica abre a lista, confere se ela está sincronizada, vê no corredor o que o Marcos já comprou e marca cada item com um toque. Se o item não tem preço, ela digita, e o app sugere o último preço pago. O total e a barra do orçamento atualizam na hora, e um alerta aparece se passar do limite. No fim, ela fecha a compra com o valor do caixa, e o Marcos recebe um aviso.</p>
+    <figure class="board">
+      <a href="img/fluxo.png" target="_blank" rel="noopener"><img src="img/fluxo.png" alt="Fluxo principal da lista ao fechamento da compra, com os desvios de sincronização, item já comprado, preço e orçamento" loading="lazy" width="2000" height="685"></a>
+      <figcaption>Fluxo principal no FigJam.</figcaption>
+    </figure>
+
+    <h3>Arquitetura (sitemap)</h3>
+    <p>Mantive as 5 abas do briefing: Início (com orçamento), Minhas listas, Comparar preços, Minha despensa e Perfil (com histórico). Comparar e Despensa entraram de forma simplificada, porque a pesquisa não deu força para elas.</p>
+    <figure class="board narrow">
+      <a href="img/sitemap.png" target="_blank" rel="noopener"><img src="img/sitemap.png" alt="Sitemap com as 5 abas e as 14 telas numeradas" loading="lazy" width="1880" height="1932"></a>
+      <figcaption>Sitemap.</figcaption>
+    </figure>
+
+    <h3>Escopo com MoSCoW</h3>
+    <table class="ba">
+      <thead><tr><th>Prioridade</th><th>O que entrou</th></tr></thead>
+      <tbody>
+        <tr><td>Must</td><td>Lista compartilhada com quem adicionou e quem comprou, adicionar rápido com preço, marcar como comprado, total comparado ao orçamento, orçamento mensal, usar sem conta, estados (vazio, sem internet, erro)</td></tr>
+        <tr><td>Should</td><td>Último preço pago, fechar compra, histórico, duplicar lista, onboarding e login, tamanho de letra ajustável</td></tr>
+        <tr><td>Could</td><td>Comparar preços registrados pelo casal, despensa, perfil</td></tr>
+        <tr><td>Won't (v1)</td><td>Recursos contra compra por impulso (H4 sem evidência), chat, preços reais dos mercados, integração com supermercados</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="evolucao">
+    <div class="section-label">07 · Do wireframe à interface final</div>
+    <h2>Como as telas evoluíram</h2>
+    <p>Desenhei primeiro o fluxo principal em cinza, depois o acesso completo (splash, onboarding, cadastro, convite ao parceiro e recuperar senha), as demais telas do briefing e 6 estados. Algumas decisões vieram direto da pesquisa:</p>
+    <ul>
+      <li><strong>Preço em cada item e total fixo no rodapé</strong>, porque a reclamação mais repetida sobre o Bring! era não ter campo de preço (H2).</li>
+      <li><strong>"Comprado por Marcos"</strong> no item, porque o problema do casal é comprar duas vezes a mesma coisa (H5).</li>
+      <li><strong>Último preço pago já preenchido</strong> ao adicionar um item, porque anotar preço dá trabalho (H3).</li>
+      <li><strong>Usar sem conta</strong> e sincronização sempre visível, porque perder a lista foi uma queixa frequente (confiança).</li>
+      <li><strong>"Faltam R$ 256,38 para R$ 1.000 no mês"</strong> no rodapé da lista, para o casal ver a meta sem sair da compra.</li>
+    </ul>
+
+    <div class="evo-row">
+      <h3>Wireframe</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/wire-inicio.png" alt="Wireframe da tela inicial" loading="lazy" width="390" height="844"><figcaption>Início</figcaption></figure>
+        <figure class="screen"><img src="img/wire-lista.png" alt="Wireframe da lista de compras" loading="lazy" width="390" height="844"><figcaption>Lista de compras</figcaption></figure>
+        <figure class="screen"><img src="img/wire-fechar.png" alt="Wireframe do fechar compra" loading="lazy" width="390" height="844"><figcaption>Fechar compra</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="evo-row">
+      <h3>Interface final</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/final-inicio.png" alt="Interface final da tela inicial com o gasto do mês e a atividade do casal" loading="lazy" width="390" height="844"><figcaption>Início</figcaption></figure>
+        <figure class="screen"><img src="img/final-lista.png" alt="Interface final da lista de compras" loading="lazy" width="390" height="844"><figcaption>Lista de compras</figcaption></figure>
+        <figure class="screen"><img src="img/final-fechar.png" alt="Interface final do fechar compra" loading="lazy" width="390" height="844"><figcaption>Fechar compra</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="identidade">
+    <div class="section-label">08 · Identidade visual e tokens</div>
+    <h2>Economia Natural</h2>
+    <p>Criei a identidade visual e o guia de acessibilidade do app: verde para confiança e organização, tons neutros para leitura e âmbar para atenção. O briefing sugeria laranja. Escolhi o âmbar porque ele chama atenção sem parecer erro, e o erro fica com o vermelho.</p>
+    <div class="logo-row">
+      <img src="img/logo-simbolo.svg" alt="Símbolo do Compra Certa: carrinho com um check e rodas âmbar" width="72" height="72">
+      <span class="wordmark" aria-hidden="true">Compra <span>Certa</span></span>
+    </div>
+    <p class="caption">O logotipo junta o carrinho e o check: a lista conferida pelo casal. As rodas âmbar têm 3,3:1 de contraste com o verde. O nome usa Poppins, só na marca.</p>
+    <div class="palette six">
+      <div class="swatch"><i style="background:#166534"></i><div><b>Verde principal</b><span>#166534 · branco 7,1:1</span></div></div>
+      <div class="swatch"><i style="background:#14532D"></i><div><b>Verde escuro</b><span>#14532D · 9,1:1</span></div></div>
+      <div class="swatch"><i style="background:#DCFCE7"></i><div><b>Verde claro</b><span>#DCFCE7 · cards</span></div></div>
+      <div class="swatch"><i style="background:#F59E0B"></i><div><b>Âmbar</b><span>#F59E0B · só fundo</span></div></div>
+      <div class="swatch"><i style="background:#17211B"></i><div><b>Texto</b><span>#17211B · 15,5:1</span></div></div>
+      <div class="swatch"><i style="background:#B42318"></i><div><b>Erro</b><span>#B42318 · 6,6:1</span></div></div>
+    </div>
+    <p>Na revisão do guia, encontrei 4 ajustes. O âmbar como texto tinha só 2,15:1, então ele ficou só como fundo e ganhou um tom escuro, #B45309, para texto e ícone. Os campos ganharam uma borda de 4,8:1, #6B7280. O cinza neutro ficou só sobre branco. E a fonte passou para a Atkinson Hyperlegible Next, que tem os pesos Medium e SemiBold.</p>
+    <div class="type-sample" aria-label="Escala tipográfica Atkinson Hyperlegible Next">
+      <span class="t28">28 · Título da tela</span>
+      <span class="t20">20 · Título de seção</span>
+      <span class="t16">16 · Corpo, botões e itens da lista</span>
+      <span class="t14">14 · Legenda (o menor tamanho do app)</span>
+    </div>
+    <p>A Atkinson Hyperlegible foi criada para diferenciar caracteres parecidos, como o 0 e o O. Isso ajuda a ler preço rápido no corredor e responde à avaliação sobre letra pequena. As variáveis do Figma têm dois modos, <strong>Wireframe</strong> (cinza, Inter) e <strong>Interface final</strong> (cores, Atkinson), ligados aos mesmos componentes.</p>
+  </section>
+
+  <section id="avaliacao">
+    <div class="section-label">09 · Avaliação</div>
+    <h2>12 problemas, 9 corrigidos</h2>
+    <p>Sem participantes para teste, fiz uma avaliação heurística (as 10 heurísticas de Nielsen) e uma revisão de acessibilidade (WCAG 2.2) do protótipo. Não encontrei problemas graves: todos os textos passam no contraste AA. Encontrei 5 problemas médios e 7 leves, e corrigi os médios e 4 dos leves.</p>
+    <table class="ba">
+      <thead><tr><th>Antes</th><th>Depois</th></tr></thead>
+      <tbody>
+        <tr><td>A lista não rolava, e o último item ficava escondido atrás do rodapé</td><td>A lista rola, e o total fica fixo embaixo</td></tr>
+        <tr><td>"Remover da lista" e "Sair da conta" agiam direto</td><td>Aviso com "Desfazer" ao remover e diálogo de confirmação ao sair</td></tr>
+        <tr><td>Adicionar item, pôr na lista e copiar link sem nenhum retorno</td><td>Avisos curtos de confirmação</td></tr>
+        <tr><td>Chips com 34 px e link com 18 px de área de toque</td><td>Todos com 44 px, como pede o guia</td></tr>
+        <tr><td>"Diferença + R$ 0,48" no fechamento</td><td>"Pagaram a mais que o planejado: R$ 0,48"</td></tr>
+        <tr><td>Erro de senha só no topo da tela</td><td>Mensagem também embaixo do campo</td></tr>
+      </tbody>
+    </table>
+    <div class="screens four">
+      <figure class="screen"><img src="img/final-removido.png" alt="Lista com aviso de item removido e opção Desfazer" loading="lazy" width="390" height="844"><figcaption>Item removido, com Desfazer</figcaption></figure>
+      <figure class="screen"><img src="img/final-estourado.png" alt="Lista com alerta de R$ 35,40 acima do orçamento do mês" loading="lazy" width="390" height="844"><figcaption>Orçamento estourado</figcaption></figure>
+      <figure class="screen"><img src="img/final-offline.png" alt="Lista sem internet com aviso de que as mudanças ficam salvas no celular" loading="lazy" width="390" height="844"><figcaption>Sem internet</figcaption></figure>
+      <figure class="screen"><img src="img/final-erro-senha.png" alt="Tela de entrar com erro de senha" loading="lazy" width="390" height="844"><figcaption>Erro de senha</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="telas">
+    <div class="section-label">10 · Protótipo e telas finais</div>
+    <h2>Planejar, comprar e fechar a conta</h2>
+    <div class="screens four">
+      <figure class="screen"><img src="img/final-listas.png" alt="Minhas listas com três listas ativas" loading="lazy" width="390" height="844"><figcaption>Minhas listas</figcaption></figure>
+      <figure class="screen"><img src="img/final-adicionar.png" alt="Adicionar produto com último preço pago preenchido" loading="lazy" width="390" height="844"><figcaption>Adicionar produto</figcaption></figure>
+      <figure class="screen"><img src="img/final-concluida.png" alt="Compra concluída com R$ 744 de R$ 1.000 no mês" loading="lazy" width="390" height="844"><figcaption>Compra concluída</figcaption></figure>
+      <figure class="screen"><img src="img/final-perfil.png" alt="Perfil com tamanho do texto e notificações" loading="lazy" width="390" height="844"><figcaption>Perfil e acessibilidade</figcaption></figure>
+    </div>
+    <p>Comparar preços e Despensa entraram simplificadas. A comparação usa só os preços que o próprio casal registrou e avisa que não são preços oficiais dos mercados.</p>
+    <div class="screens four">
+      <figure class="screen"><img src="img/final-comparar.png" alt="Comparar preços do café entre mercados, com preços registrados pelo casal" loading="lazy" width="390" height="844"><figcaption>Comparar preços</figcaption></figure>
+      <figure class="screen"><img src="img/final-despensa.png" alt="Despensa com itens acabando e botão Pôr na lista" loading="lazy" width="390" height="844"><figcaption>Despensa</figcaption></figure>
+      <figure class="screen"><img src="img/final-splash.png" alt="Splash com o logotipo do Compra Certa" loading="lazy" width="390" height="844"><figcaption>Splash</figcaption></figure>
+      <figure class="screen"><img src="img/final-boasvindas.png" alt="Boas-vindas com criar conta, entrar e continuar sem conta" loading="lazy" width="390" height="844"><figcaption>Boas-vindas</figcaption></figure>
+    </div>
+
+    <h3>Cadastro com convite ao parceiro</h3>
+    <p>O cadastro tem 2 etapas. Na segunda, a Verônica convida o Marcos por código ou pelo WhatsApp, e ele aceita numa tela própria. Quem não quer conta pode usar o app só no próprio celular.</p>
+    <div class="screens">
+      <figure class="screen"><img src="img/final-convite.png" alt="Cadastro etapa 2 com código de convite e envio pelo WhatsApp" loading="lazy" width="390" height="844"><figcaption>Convite ao parceiro</figcaption></figure>
+      <figure class="screen"><img src="img/final-aceitar.png" alt="Marcos aceitando o convite para a lista do casal" loading="lazy" width="390" height="844"><figcaption>Marcos aceita o convite</figcaption></figure>
+      <figure class="screen"><img src="img/final-inicio.png" alt="Início com a atividade do casal" loading="lazy" width="390" height="844"><figcaption>Início do casal</figcaption></figure>
+    </div>
+
+    <div class="proto">
+      <div>
+        <h3 style="margin:0 0 6px">Protótipo navegável</h3>
+        <p>Dois fluxos: a compra do casal (da lista até a compra concluída e o histórico) e o acesso, do splash ao cadastro e ao convite aceito pelo Marcos.</p>
+      </div>
+      <a class="btn btn-primary" href="https://www.figma.com/proto/nS1l9JQclnk2PEqGbiZoUL/Compra-Certa?node-id=12-927&amp;page-id=12%3A926&amp;starting-point-node-id=12%3A927&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir no Figma</a>
+    </div>
+  </section>
+
+  <section id="aprendizados">
+    <div class="section-label">11 · Aprendizados</div>
+    <h2>O que aprendi</h2>
+    <ul>
+      <li><strong>A pesquisa pode enfraquecer a ideia, e isso é bom.</strong> Descobrir que o Listonic já tinha controle de orçamento me obrigou a achar um diferencial mais específico: o total do casal durante a compra.</li>
+      <li><strong>Hipótese sem evidência fica no case, mas fora do escopo.</strong> A compra por impulso parecia óbvia, mas nenhuma avaliação falou dela.</li>
+      <li><strong>Desenhar para duas pessoas muda o fluxo.</strong> O convite, o "comprado por" e o aviso ao fechar a compra só existem porque o usuário é o casal.</li>
+      <li><strong>Acessibilidade como decisão, não como revisão.</strong> A fonte, o mínimo de 14 px e as áreas de 44 px vieram do guia de identidade, antes das telas finais.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Yara Fabricia · Projeto conceitual de estudo</span>
+    <span><a href="https://portfolioyarauxuidesign.vercel.app">Voltar ao portfólio</a> · <a href="mailto:yarafabricia.ux@gmail.com">yarafabricia.ux@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
